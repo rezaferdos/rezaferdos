@@ -46,6 +46,8 @@ My goal is to combine programming and networking expertise to grow as a versatil
 - Database design & implementation with SQL Server  
 - Querying and T-SQL programming
 
+[See POS Project Source Code](https://github.com/rezaferdos/POS-SQL-Server)
+
 ### Version Control
 <p>
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="30" height="30"/>
